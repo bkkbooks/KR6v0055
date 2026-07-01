@@ -1,0 +1,98 @@
+canonical_identifier: bkk:krp/KR6v0055/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0055/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 如來在金棺囑累清淨莊嚴敬福經
+  identifiers:
+    krp: KR6v0055
+    cbeta: ZW04n0043b
+    cbeta_old_id: ZW04n0043b
+    authorityid: CA0008435
+    json_key: ZW0043b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0043b.xml
+    old_id: ZW04n0043b
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0055_000-ZW.yaml, hash: 'sha256:de8a06c0cd2f479fa29b78bc1241affd60a1759f09af9d4018075d60c4e62f53'}
+  - {seq: 1, filename: KR6v0055_001-ZW.yaml, hash: 'sha256:507d59f44fdf9cb6fd4aab2511e271b3d84a5032aa68593eeb2de239c7695c15'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0055_000-ZW.markers.yaml, hash: 'sha256:8122aebee89a4326b8d68fcd10fe9ff75cf8c0a9f0378cd529f31378dea5b2cd'}
+  - {seq: 1, role: markers, filename: assets/KR6v0055_001-ZW.markers.yaml, hash: 'sha256:b1c37b94fbd01c66f15f64eeafa9c672ae8f5523deabad11f51530e5ceae5c09'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0055_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 錄文二：如來在金棺囑累清淨莊嚴敬福經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 5985
+  label: 如來在金棺囑累清淨莊嚴敬福經一卷
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-1
+    span:
+    - body
+    - 1740
+    - 1740
+  label: 附：《敬福經》雜考
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-2
+    span:
+    - body
+    - 1749
+    - 1749
+  label: 一、《敬福經》的產生與發展
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-3
+    span:
+    - body
+    - 2753
+    - 2753
+  label: 二、經錄中所見《敬福經》雜考
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-4
+    span:
+    - body
+    - 4225
+    - 4225
+  label: 三、《敬福經》的流傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-5
+    span:
+    - body
+    - 5024
+    - 5024
+  label: 四、《敬福經》的主旨、產生背景與意義
+  type: mulu
+  level: 1
+hash: sha256:274662ae1a3e868c000bed7b10528ec6d9643cd69900f67ec81cc8e07a9b7f14

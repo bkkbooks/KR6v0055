@@ -1,0 +1,100 @@
+canonical_identifier: bkk:krp/KR6v0055/v1
+canonical_location: https://kanripo.org/bkk/KR6v0055/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 如來在金棺囑累清淨莊嚴敬福經
+  identifiers:
+    alt_id:
+    - W04n0043b
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0043b.xml
+    old_id: ZW04n0043b
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0055_000.yaml, hash: 'sha256:963c9ae4e830af5be6e0fac32b8231077ccac7fafdc153fbef10df8d73ac2ee6'}
+  - {seq: 1, filename: KR6v0055_001.yaml, hash: 'sha256:d4da5262af4a51816548484de36997165ac1ab939ab3a6df808630802126b773'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0055_000.markers.yaml, hash: 'sha256:1f731c37de8fc827a284ba14c93e90b18e6279f3b37633697662b1b892aeb15a'}
+  - {seq: 1, role: markers, filename: assets/KR6v0055_001.markers.yaml, hash: 'sha256:04b141994f6ef60a34b76ae4f38df683013c64e654215051c2c5bc41836df259'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0055_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 錄文二：如來在金棺囑累清淨莊嚴敬福經
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 5985
+  label: 如來在金棺囑累清淨莊嚴敬福經一卷
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-1
+    span:
+    - body
+    - 1740
+    - 1740
+  label: 附：《敬福經》雜考
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-2
+    span:
+    - body
+    - 1749
+    - 1749
+  label: 一、《敬福經》的產生與發展
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-3
+    span:
+    - body
+    - 2753
+    - 2753
+  label: 二、經錄中所見《敬福經》雜考
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-4
+    span:
+    - body
+    - 4225
+    - 4225
+  label: 三、《敬福經》的流傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0055_ZW_001-mulu-5
+    span:
+    - body
+    - 5024
+    - 5024
+  label: 四、《敬福經》的主旨、產生背景與意義
+  type: mulu
+  level: 1
+hash: sha256:208f326301d11188a6e9a1043161e542f8e4629190401dbfbc79ace8b76504a0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: ZW
