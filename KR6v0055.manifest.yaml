@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0055_000.yaml, hash: 'sha256:963c9ae4e830af5be6e0fac32b8231077ccac7fafdc153fbef10df8d73ac2ee6'}
-  - {seq: 1, filename: KR6v0055_001.yaml, hash: 'sha256:d4da5262af4a51816548484de36997165ac1ab939ab3a6df808630802126b773'}
+  - {seq: 0, filename: KR6v0055_000.yaml, hash: 'sha256:de8a06c0cd2f479fa29b78bc1241affd60a1759f09af9d4018075d60c4e62f53'}
+  - {seq: 1, filename: KR6v0055_001.yaml, hash: 'sha256:507d59f44fdf9cb6fd4aab2511e271b3d84a5032aa68593eeb2de239c7695c15'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0055_000.markers.yaml, hash: 'sha256:1f731c37de8fc827a284ba14c93e90b18e6279f3b37633697662b1b892aeb15a'}
-  - {seq: 1, role: markers, filename: assets/KR6v0055_001.markers.yaml, hash: 'sha256:04b141994f6ef60a34b76ae4f38df683013c64e654215051c2c5bc41836df259'}
+  - {seq: 0, role: markers, filename: assets/KR6v0055_000.markers.yaml, hash: 'sha256:d86db308d738fda25785e5a2990b4cfb788858c79b9fc9673e7bebf65010c987'}
+  - {seq: 1, role: markers, filename: assets/KR6v0055_001.markers.yaml, hash: 'sha256:f03e39d14ac7cfe31e5f8dcbd0767eaaa77e3509b1db479c67fffad23b923ec8'}
 table_of_contents:
 - ref:
     seq: 0
@@ -92,9 +92,6 @@ table_of_contents:
   label: 四、《敬福經》的主旨、產生背景與意義
   type: mulu
   level: 1
-hash: sha256:208f326301d11188a6e9a1043161e542f8e4629190401dbfbc79ace8b76504a0
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cc2144a7320e091963b09f542673f8fc81ed2e28ef3a27bb0bface2da7640560
 editions:
 - short: ZW
