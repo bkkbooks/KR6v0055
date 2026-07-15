@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0055/v1
 canonical_location: https://kanripo.org/bkk/KR6v0055/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 如來在金棺囑累清淨莊嚴敬福經
   identifiers:
@@ -16,11 +16,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0055_000.yaml, hash: 'sha256:de8a06c0cd2f479fa29b78bc1241affd60a1759f09af9d4018075d60c4e62f53'}
-  - {seq: 1, filename: KR6v0055_001.yaml, hash: 'sha256:507d59f44fdf9cb6fd4aab2511e271b3d84a5032aa68593eeb2de239c7695c15'}
+  - {seq: 0, filename: KR6v0055_000.yaml, hash: 'sha256:963c9ae4e830af5be6e0fac32b8231077ccac7fafdc153fbef10df8d73ac2ee6'}
+  - {seq: 1, filename: KR6v0055_001.yaml, hash: 'sha256:31c11c9dc5e059f0420ff6d87dc06af159468ff35226cc1362dccac9b9f6a293'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0055_000.markers.yaml, hash: 'sha256:d86db308d738fda25785e5a2990b4cfb788858c79b9fc9673e7bebf65010c987'}
-  - {seq: 1, role: markers, filename: assets/KR6v0055_001.markers.yaml, hash: 'sha256:f03e39d14ac7cfe31e5f8dcbd0767eaaa77e3509b1db479c67fffad23b923ec8'}
+  - {seq: 0, role: markers, filename: assets/KR6v0055_000.markers.yaml, hash: 'sha256:a00888be59f11794f895a910cfce6be72f03dc945a1d83756024625cdf7ef952'}
+  - {seq: 1, role: markers, filename: assets/KR6v0055_001.markers.yaml, hash: 'sha256:6012c7ab887354857b05f6761509069c37a298d876c1a2d592bc9ecfb2cabf84'}
 table_of_contents:
 - ref:
     seq: 0
@@ -92,6 +92,9 @@ table_of_contents:
   label: 四、《敬福經》的主旨、產生背景與意義
   type: mulu
   level: 1
-hash: sha256:cc2144a7320e091963b09f542673f8fc81ed2e28ef3a27bb0bface2da7640560
+hash: sha256:0905ea251dbf9fc449acc8adfdbaccf057cbbfe229368ca56cdb55f10378043a
 editions:
 - short: ZW
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

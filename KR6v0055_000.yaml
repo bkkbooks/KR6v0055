@@ -1,8 +1,8 @@
 canonical_identifier: bkk:krp/KR6v0055/zw/v1/juan/0
 seq: 0
 front:
-  text: 錄文二
-  hash: sha256:a492f85a82e4a8765c0cdb17e2e643d208c3fca3f7aed27f1ca9d65a993dd824
+  text: 録文二
+  hash: sha256:71793d946faad476c84cf59dcb9687444c1e1f98dfd6486c6e20bbbbd077d8b9
   markers:
   - {type: 其他, offset: 0, content: 錄文二：如來在金棺囑累清淨莊嚴敬福經, id: KR6v0055_ZW_000-mulu-1, level: '1'}
 body:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/ZW/ZW04/ZW04n0043b.xml
     old_id: ZW04n0043b
-hash: sha256:de8a06c0cd2f479fa29b78bc1241affd60a1759f09af9d4018075d60c4e62f53
+hash: sha256:963c9ae4e830af5be6e0fac32b8231077ccac7fafdc153fbef10df8d73ac2ee6
