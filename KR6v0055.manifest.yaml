@@ -16,17 +16,17 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR6v0055_000.yaml, hash: 'sha256:963c9ae4e830af5be6e0fac32b8231077ccac7fafdc153fbef10df8d73ac2ee6'}
+  - {seq: 0, filename: KR6v0055_000.yaml, hash: 'sha256:f679d68cc5fb6110029c4234daa2206aebee52fa4d4951302f5e3c4327c70b89'}
   - {seq: 1, filename: KR6v0055_001.yaml, hash: 'sha256:31c11c9dc5e059f0420ff6d87dc06af159468ff35226cc1362dccac9b9f6a293'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0055_000.markers.yaml, hash: 'sha256:a00888be59f11794f895a910cfce6be72f03dc945a1d83756024625cdf7ef952'}
+  - {seq: 0, role: markers, filename: assets/KR6v0055_000.markers.yaml, hash: 'sha256:f36790d55089b99d4e05f61702a62628ef1b5f1166252bd2c35886e7236ce619'}
   - {seq: 1, role: markers, filename: assets/KR6v0055_001.markers.yaml, hash: 'sha256:6012c7ab887354857b05f6761509069c37a298d876c1a2d592bc9ecfb2cabf84'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0055_ZW_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 錄文二：如來在金棺囑累清淨莊嚴敬福經
@@ -92,7 +92,7 @@ table_of_contents:
   label: 四、《敬福經》的主旨、產生背景與意義
   type: mulu
   level: 1
-hash: sha256:0905ea251dbf9fc449acc8adfdbaccf057cbbfe229368ca56cdb55f10378043a
+hash: sha256:34ca55715f0077bc8270ab900a4cca37e86f3b8e337446f80cfa87e3626dd951
 editions:
 - short: ZW
 mappings:
